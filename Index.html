@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Our Team | CreativeWeb</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <div class="company-intro">
+                <h1>CreativeWeb</h1>
+                <p class="tagline">Innovative Solutions for a Digital World</p>
+            </div>
+            <div class="team-intro">
+                <h2>Meet Our Team</h2>
+                <p class="intro-text">At CreativeWeb, we believe our strength lies in our diverse team of creative professionals. Each member brings unique skills and perspectives that drive our success in delivering cutting-edge digital solutions to clients worldwide.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="team-section">
+        <div class="container">
+            <!-- Filter Controls -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Members</button>
+                <button class="filter-btn" data-filter="designer">Design Team</button>
+                <button class="filter-btn" data-filter="developer">Development</button>
+                <button class="filter-btn" data-filter="management">Management</button>
+            </div>
+
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card" data-role="designer">
+                    <div class="card-image">
+                        <img src="w1.jpg" alt="Hamna Rafique">
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Hamna Rafique</h3>
+                        <p class="role">Lead UI/UX Designer</p>
+                        <p class="bio">Creative visionary with 8+ years experience specializing in user-centered design and interactive prototypes.</p>
+                        <button class="view-profile">View Full Profile</button>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card" data-role="developer">
+                    <div class="card-image">
+                        <img src="m1.jpeg" alt="Abdul Rehman">
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Abdul Rehman</h3>
+                        <p class="role">Senior Frontend Developer</p>
+                        <p class="bio">JavaScript expert specializing in React and Vue frameworks with a focus on performance optimization.</p>
+                        <button class="view-profile">View Full Profile</button>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="team-card" data-role="management">
+                    <div class="card-image">
+                        <img src="w2.jpg" alt="Tasneef Riaz">
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tasneef Riaz</h3>
+                        <p class="role">Project Director</p>
+                        <p class="bio">Certified Scrum Master with 10+ years experience leading cross-functional teams to successful project delivery.</p>
+                        <button class="view-profile">View Full Profile</button>
+                    </div>
+                </div>
+
+                <!-- Team Member 4 -->
+                <div class="team-card" data-role="developer">
+                    <div class="card-image">
+                        <img src="m2.webp" alt="Umer">
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Umer</h3>
+                        <p class="role">Backend Architect</p>
+                        <p class="bio">Specializes in scalable cloud architectures and microservices with expertise in Node.js and AWS.</p>
+                        <button class="view-profile">View Full Profile</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal Structure -->
+    <div class="modal" id="profileModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div class="modal-body">
+               
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
